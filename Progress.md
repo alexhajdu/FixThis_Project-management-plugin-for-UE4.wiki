@@ -1,7 +1,7 @@
 # 2018
 ### week 20
-* Working on back compatibility so current users and users who don't want to use 3rd party integration can use the plugin as it is now
+* Working on back compatibility so current 1.x users and 2.x users who don't want to use 3rd party integration can use the plugin as it is now - offline
 * Improved console logging
-* Generic tasks, created in Trello are now correctly displayed in the editor
+* Generic tasks, created in Trello are now correctly displayed in the editor window
 * Sync with the existing board is now working
-* Creating a new board and creating invitation ticket is working
+* Creating and init newly created board with all columns, tags, and the welcome read_me ticket is working

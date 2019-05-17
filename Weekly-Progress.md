@@ -1,3 +1,4 @@
+# 2018
 ### week 20
 * Working on back compatibility so current users and users who don't want to use 3rd party integration can use the plugin as it is now
 * Improved console logging

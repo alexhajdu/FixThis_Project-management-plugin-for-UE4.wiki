@@ -1,6 +1,6 @@
 **Introduction**
 
-* Trello Integration****
+* Trello Integration
 * Jira Integration
 
 

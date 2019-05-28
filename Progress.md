@@ -5,3 +5,9 @@
 * Generic tasks, created in Trello are now correctly displayed in the editor window
 * Sync with the existing board is now working
 * Creating and init newly created board with all columns, tags, and the welcome read_me ticket is working
+
+### week 21
+* Removed legacy API and replaced with the new one
+* Project migrated from svn to private Github repository
+
+### week 22

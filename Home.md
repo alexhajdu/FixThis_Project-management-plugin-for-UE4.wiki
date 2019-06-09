@@ -1,8 +1,21 @@
-Welcome to the fix_this wiki!
+# About
+
+FixThis is an advanced project management plugin for the Unreal Engine. 
+
+The plugin is extending regular tasks with UE4 related possibilities like focus to 
+
+It gives also a great overview for project managers to 
+
+Proper game development needs project management. 
 
 # Installation
 
-I suggest to install
+To share the plugin with your team it's necessary to keep the plugin within the project folders structure.
+
+1. Download and install the plugin from Unreal Launcher 
+1.  Locate the newly installed plugin ( e.g. _c:\Program Files\Epic Games\UE_4.xx\Engine\Plugins\Marketplace\FixThis_ )
+1.  In your project folder look for `Plugins` folder. Create one, if not exists
+1.  Copy FixThis folder you have located in the step 2 to `Plugins`
 
 # Modes
 
@@ -14,7 +27,9 @@ I suggest to install
 # License
 
 The MIT License (MIT)
+
 Copyright (c) 2019 Mr.Fox and friends, s.r.o
+
 Permission is hereby granted, free of charge, to any person obtaining a copy of this
 software and associated documentation files (the "Software"), to deal in the Software
 without restriction, including without limitation the rights to use, copy, modify, merge,

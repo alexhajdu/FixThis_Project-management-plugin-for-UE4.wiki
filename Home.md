@@ -1,12 +1,10 @@
 # About
 
 FixThis is an advanced project management plugin for the Unreal Engine. It's working either offline or synced with selected 3rd party project management solutions. extending regular tasks with UE4 related possibilities.
+FixThis adds also 
 
-## Supported 
-
-## Features
-
-* Create task 
+### Features
+* Minimize distractions while switching the applications and create tasks right in the editor
 
 It gives also a great overview for project managers to 
 
@@ -17,6 +15,13 @@ To share the plugin with your team it's necessary to install FixtThis as a proje
 1. Download and install the plugin from Unreal Launcher 
 1. Locate the installed plugin ( usually _C:\Program Files\Epic Games\UE_4.xx\Engine\Plugins\Marketplace\FixThis_ )
 1. In your project create a _Plugins_ folder and copy the previously located plugin so the path will be _<Project>/Plugins/FixThis_
+
+#Tasks
+
+FixThis is working with 3 types of tasks
+* Blueprint
+* Level
+* Generic ( valid only in the online mode )
 
 # Modes
 

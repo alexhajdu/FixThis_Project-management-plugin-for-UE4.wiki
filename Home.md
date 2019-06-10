@@ -1,10 +1,10 @@
 # About
 
-FixThis is an advanced project management plugin for the Unreal Engine. 
+FixThis is an advanced project management plugin for the Unreal Engine. It's working either offline or synced with selected 3rd party project management solutions. extending regular tasks with UE4 related possibilities.
 
-The plugin is extending regular tasks with UE4 related possibilities.
+## Supported 
 
-### Features
+## Features
 
 * Create task 
 
@@ -26,7 +26,11 @@ The plugin is working offline or in tandem with the 3rd party project management
 
 All tasks are created in the project and no task is synced to server.
 
-## Trello
+## Online mode
+
+### 3rd party integrations
+Currently, Trello is the only integration fully implemented. 
+Jira integration is under development.
 
 
 # License

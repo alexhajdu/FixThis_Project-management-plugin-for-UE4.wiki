@@ -16,12 +16,26 @@ To share the plugin with your team it's necessary to install FixtThis as a proje
 1. Locate the installed plugin ( usually _C:\Program Files\Epic Games\UE_4.xx\Engine\Plugins\Marketplace\FixThis_ )
 1. In your project create a _Plugins_ folder and copy the previously located plugin so the path will be _<Project>/Plugins/FixThis_
 
-#Tasks
+# Workflow
+
+### Offline vs Online
+
+You can switch from offline to online anytime. It means, you can start offline and after a couple of weeks, you can go online. All your tasks will be automatically recreated on the server and you can enjoy the benefits of online mode.
+
+
+### Tasks
 
 FixThis is working with 3 types of tasks
 * Blueprint
 * Level
 * Generic ( valid only in the online mode )
+
+#### Blueprint tasks
+Blueprint tasks are living in the blueprints. If you are working online, tasks are also created and modified in your board within Blueprints column.
+
+#### Level tasks
+
+#### Generic tasks
 
 # Modes
 
@@ -29,10 +43,11 @@ The plugin is working offline or in tandem with the 3rd party project management
 
 ## Offline mode
 
-All tasks are created in the project and no task is synced to server.
+All tasks are created in the project and no task is synced to the server.
 
 ## Online mode
 
+Adds members, tags and comments.??
 ### 3rd party integrations
 Currently, Trello is the only integration fully implemented. 
 Jira integration is under development.

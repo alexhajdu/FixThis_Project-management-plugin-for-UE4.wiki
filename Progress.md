@@ -11,3 +11,5 @@
 * Project migrated from svn to private Github repository
 
 ### week 22
+* Improved tasks syncing
+* Refactorings

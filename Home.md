@@ -1,22 +1,30 @@
 # About
 
-FixThis is an advanced project management plugin for the Unreal Engine. It's working either offline or synced with selected 3rd party project management solutions. extending regular tasks with UE4 related possibilities.
-FixThis adds also 
+FixThis is an advanced project management plugin for the Unreal Engine. It's working either offline or synced with selected 3rd party project management solutions.
+
+The plugin works in both C++ or Blueprints projects
+
+Supported versions: 4.21, 4.22
 
 ### Features
+* Create tasks from blueprint comments
+* Create tasks right in the level in the form of visual note
 * Minimize distractions while switching the applications and create tasks right in the editor
-
-It gives also a great overview for project managers to 
 
 # Installation
 
-To share the plugin with your team it's necessary to install FixtThis as a project plugin. This keeps the plugin within the project folders structure and you can add it under source control.
+To share the plugin with your team it's necessary to install FixtThis as a project plugin. Installing this way you keep the plugin within the project folders structure so you can add it under source control.
 
 1. Download and install the plugin from Unreal Launcher 
 1. Locate the installed plugin ( usually _C:\Program Files\Epic Games\UE_4.xx\Engine\Plugins\Marketplace\FixThis_ )
 1. In your project create a _Plugins_ folder and copy the previously located plugin so the path will be _<Project>/Plugins/FixThis_
 
 # Workflow
+
+### Main panels
+
+Plugin contains from three main parts. In the header you can see the plugin version, working mode and sync status.
+In the top right there are two buttons: Setup and Tasks.
 
 ### Offline vs Online
 
@@ -47,7 +55,7 @@ All tasks are created in the project and no task is synced to the server.
 
 ## Online mode
 
-Adds members, tags and comments.??
+Adds members, tags, and comments.??
 ### 3rd party integrations
 Currently, Trello is the only integration fully implemented. 
 Jira integration is under development.

@@ -3,14 +3,19 @@ Last edits: `Jan 2020`
 ***
 
 # How to
+* [Installation](#how-to-install)
+
 # Development
 * [Feature requests and bug reports](#feature-requests-and-bug-reports)
 
 
 ***
 
+## How to install
 
-# Feature requests and bug reports
+
+
+## Feature requests and bug reports
 
 > Please note, the plugin is being developed by a solo developer. Sometimes, it takes time to respond to your issue. Thank you for your patience and understanding. 
 

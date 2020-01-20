@@ -1,6 +1,7 @@
-# Fix This! plugin wiki
+Last edits: `Jan 2020`
 
-Last edits: `Jan 2020` - **! ! !  W o r k  i n  p r o g r e s s  ! ! !**
+***
+
 # How to
 # Development
 * [Feature requests and bug reports](#feature-requests-and-bug-reports)

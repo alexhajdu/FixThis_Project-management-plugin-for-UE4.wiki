@@ -7,6 +7,7 @@ Last edits: `Jan 2020`
 
 # Development
 * [Feature requests and bug reports](#feature-requests-and-bug-reports)
+* About author
 
 
 ***
@@ -26,5 +27,8 @@ Install the plugin as an engine or as a project plugin. It doesn't matter in thi
 For bug reports and feature requests please open a new Issue and tag it with the appropriate tag.
 
 [[p/bug_report.png]]
+
+## About the author
+
 
 

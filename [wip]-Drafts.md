@@ -1,7 +1,9 @@
 # WIP documents
 
+### Local data
+Keep data object under source control for easy resolving of the potential file corruption...
 
-***
+
 
 
 # About

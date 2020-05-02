@@ -1,6 +1,7 @@
 # WIP documents
 
 ### Local data
+The file is saved within the plugin folders - `../Plugins/FixThis/FixThisData.dat`
 Keep data object under source control for easy resolving of the potential file corruption...
 
 
